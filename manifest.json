@@ -1,22 +1,22 @@
 {
   "tv": {
-    "versionName": "1.4.4",
-    "versionCode": 32,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.4.apk",
-    "sha256": "38582d89652594a409df378cb31d81894961b7d58a1b873d3e65e3e18a1d2fb9",
-    "notes": "أربعة ثيمات جديدة: أزرق ليلي، أسود ذهبي، أبيض نظيف، بنفسجي عصري، مع واجهة أنظف وتباعد موحّد وأرقام أوضح. الثيمات الجديدة بتحترم حجم الواجهة وإعلان الصورة الكاملة."
+    "versionName": "1.4.5",
+    "versionCode": 33,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.5.apk",
+    "sha256": "8ebdbb26c4ca5e690b95e7b4f677e807285853dc5222c2d56787967ade5c2c40",
+    "notes": "ثيمان جديدان: بطاقات نهارية وبورصة LED عصري، مع تحسين توزيع البطاقات على الشاشات العريضة واتجاه صور الشعار والإعلان."
   },
   "remote": {
-    "versionName": "1.4.4",
-    "versionCode": 19,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.4.apk",
-    "sha256": "419d6ace216675364db24f93b47d2d12939137c62123a186373463d7d551bfbe",
-    "notes": "اختيار الثيمات الأربعة الجديدة من قسم الشكل، وواجهة ريموت أنظف: بطاقات أوضح وأزرار أكبر ومساحات مريحة."
+    "versionName": "1.4.5",
+    "versionCode": 20,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.5.apk",
+    "sha256": "5a1aa5d146ffcb1b404a3daead7012eb569d34ffd8331b469a99cff5f23f506b",
+    "notes": "اختيار الثيمين الجديدين من قسم الشكل، وبطاقة تلفزيون حالي أوضح بالإعدادات وتحسين أزرار الشريط السفلي."
   },
   "windows": {
-    "versionName": "1.4.4",
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-Setup-1.4.4.exe",
-    "sha256": "718fe797fd1a01eb0c3e6e9b50fca160052e98d19a05864fbe6fa2d21cd512a2",
-    "notes": "نسخة الويندوز بمستوى الأندرويد: الثيمات الأربعة الجديدة وثيم LED، التحكم بحجم الواجهة، شريط إعلان بصور متحركة والصورة كاملة، إبقاء الشاشة مضيئة والتشغيل التلقائي، التحكم الكامل من تطبيق الريموت، والتحديث من داخل التطبيق من الإعدادات."
+    "versionName": "1.4.5",
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-Setup-1.4.5.exe",
+    "sha256": "bd1b94091cfa34c4df5884761933c1c11292c9d86051e731bff201eb609cc80c",
+    "notes": "الثيمان الجديدان بطاقات نهارية وبورصة LED عصري على نسخة الويندوز، بنفس التحكم من الريموت والتحديث من الإعدادات."
   }
 }
