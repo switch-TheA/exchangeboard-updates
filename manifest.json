@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionName": "1.4.1",
-    "versionCode": 29,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.1.apk",
-    "sha256": "78a9703caee170153dfa2974cfd9c0ee43510063175be35beae42731ddc4a193",
-    "notes": "التحكم بحجم الواجهة تكبيراً وتصغيراً مع ملاءمة أفضل للشاشات، صورة الإعلان كاملة بدون قص، وثيما LED كبير وLED مدمج."
+    "versionName": "1.4.2",
+    "versionCode": 30,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.2.apk",
+    "sha256": "6c4113ac2cafc22282be4cc88a8c173c7aef14fc2e204eb04f30f3bfc10dd497",
+    "notes": "توحيد الإصدار مع الريموت 1.4.2 (نقاط حالة التلفزيونات المحفوظة في الريموت)."
   },
   "remote": {
-    "versionName": "1.4.1",
-    "versionCode": 16,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.1.apk",
-    "sha256": "a4d3ba9324b02214b643ac75454ea16b16f9ee70342ae04e741e39ffa23afb61",
-    "notes": "التحكم بحجم الواجهة على التلفزيون، خيار الصورة الكاملة للإعلان، وثيما LED كبير وLED مدمج."
+    "versionName": "1.4.2",
+    "versionCode": 17,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.2.apk",
+    "sha256": "55df6a61a510e40adf10f459795c1977c9d51c36701eec967387eb1dfa3934d9",
+    "notes": "نقطة حالة لكل تلفزيون محفوظ بالإعدادات وتبديل التلفزيون: خضراء متاح/متصل، صفراء جارٍ الفحص، حمراء غير متصل، مع عدد الشاشات المتاحة وزر تحديث الحالة."
   }
 }
