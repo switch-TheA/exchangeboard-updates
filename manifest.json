@@ -1,0 +1,16 @@
+{
+  "tv": {
+    "versionName": "0.8.13",
+    "versionCode": 27,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-0.8.13.apk",
+    "sha256": "4cbf0af2e5f0d40291d9f644b7c66c19560ddb189a81e727885aa44e0733136b",
+    "notes": "نقل التحديثات إلى مستودع خاص بها، منفصل عن موقع Switch."
+  },
+  "remote": {
+    "versionName": "1.3.10",
+    "versionCode": 14,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.3.10.apk",
+    "sha256": "4efebfe487b301a8a5624b3038933340617bb4488dc0eb4cd4d5d93d532eb276",
+    "notes": "نقل التحديثات إلى مستودع خاص بها، منفصل عن موقع Switch."
+  }
+}
