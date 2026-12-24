@@ -12,5 +12,11 @@
     "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.4.apk",
     "sha256": "419d6ace216675364db24f93b47d2d12939137c62123a186373463d7d551bfbe",
     "notes": "اختيار الثيمات الأربعة الجديدة من قسم الشكل، وواجهة ريموت أنظف: بطاقات أوضح وأزرار أكبر ومساحات مريحة."
+  },
+  "windows": {
+    "versionName": "1.4.4",
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-Setup-1.4.4.exe",
+    "sha256": "718fe797fd1a01eb0c3e6e9b50fca160052e98d19a05864fbe6fa2d21cd512a2",
+    "notes": "نسخة الويندوز بمستوى الأندرويد: الثيمات الأربعة الجديدة وثيم LED، التحكم بحجم الواجهة، شريط إعلان بصور متحركة والصورة كاملة، إبقاء الشاشة مضيئة والتشغيل التلقائي، التحكم الكامل من تطبيق الريموت، والتحديث من داخل التطبيق من الإعدادات."
   }
 }
