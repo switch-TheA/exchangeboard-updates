@@ -1,22 +1,22 @@
 {
   "tv": {
-    "versionName": "1.4.5",
-    "versionCode": 33,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.5.apk",
-    "sha256": "8ebdbb26c4ca5e690b95e7b4f677e807285853dc5222c2d56787967ade5c2c40",
-    "notes": "ثيمان جديدان: بطاقات نهارية وبورصة LED عصري، مع تحسين توزيع البطاقات على الشاشات العريضة واتجاه صور الشعار والإعلان."
+    "versionName": "1.4.6",
+    "versionCode": 34,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.6.apk",
+    "sha256": "1079ff972d94dc8455af9b59726028ea7f42cfa7bf997878e0000bb2f7a43b2f",
+    "notes": "إصلاح عطل الخروج من الريموت عند فتح قسم الشكل وتحسين ثبات الاتصال، وثيما كريسماس وLED كريسماس بثلج خفيف."
   },
   "remote": {
-    "versionName": "1.4.5",
-    "versionCode": 20,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.5.apk",
-    "sha256": "5a1aa5d146ffcb1b404a3daead7012eb569d34ffd8331b469a99cff5f23f506b",
-    "notes": "اختيار الثيمين الجديدين من قسم الشكل، وبطاقة تلفزيون حالي أوضح بالإعدادات وتحسين أزرار الشريط السفلي."
+    "versionName": "1.4.6",
+    "versionCode": 21,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.6.apk",
+    "sha256": "a5ea8cbc9d3b7342f5582d9c3143eeb1614853975df38bae0def574b035c5752",
+    "notes": "إصلاح الخروج الفوري عند فتح قسم الشكل، وحماية من القيم غير المعروفة، واختيار ثيمي الكريسماس."
   },
   "windows": {
-    "versionName": "1.4.5",
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-Setup-1.4.5.exe",
-    "sha256": "bd1b94091cfa34c4df5884761933c1c11292c9d86051e731bff201eb609cc80c",
-    "notes": "الثيمان الجديدان بطاقات نهارية وبورصة LED عصري على نسخة الويندوز، بنفس التحكم من الريموت والتحديث من الإعدادات."
+    "versionName": "1.4.6",
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-Setup-1.4.6.exe",
+    "sha256": "208a077f1cd219c9efcc9379b204792d6cb32a5b0849d03e71129b8ee7be3ade",
+    "notes": "ثيما كريسماس وLED كريسماس بثلج خفيف على نسخة الويندوز، بنفس التحكم من الريموت."
   }
 }
