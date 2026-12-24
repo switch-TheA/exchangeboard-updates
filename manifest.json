@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionName": "1.4.2",
-    "versionCode": 30,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.2.apk",
-    "sha256": "6c4113ac2cafc22282be4cc88a8c173c7aef14fc2e204eb04f30f3bfc10dd497",
-    "notes": "توحيد الإصدار مع الريموت 1.4.2 (نقاط حالة التلفزيونات المحفوظة في الريموت)."
+    "versionName": "1.4.3",
+    "versionCode": 31,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.3.apk",
+    "sha256": "a9523a08b2203b1dace812d7fff3d5e2e8c01d4c5cf877cafe7057bf4be60c70",
+    "notes": "إبقاء الشاشة مضيئة دائماً والتشغيل التلقائي عند تشغيل الشاشة (خياران بالإعدادات والريموت، مفعّلان افتراضياً)."
   },
   "remote": {
-    "versionName": "1.4.2",
-    "versionCode": 17,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.2.apk",
-    "sha256": "55df6a61a510e40adf10f459795c1977c9d51c36701eec967387eb1dfa3934d9",
-    "notes": "نقطة حالة لكل تلفزيون محفوظ بالإعدادات وتبديل التلفزيون: خضراء متاح/متصل، صفراء جارٍ الفحص، حمراء غير متصل، مع عدد الشاشات المتاحة وزر تحديث الحالة."
+    "versionName": "1.4.3",
+    "versionCode": 18,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.3.apk",
+    "sha256": "6379ee77131c0700f6d2d16117617fbe99a0a50728049dd702bf4fbb1e2c75a0",
+    "notes": "التحكم بإبقاء الشاشة مضيئة والتشغيل التلقائي، وزر «نسخ إلى شاشة أخرى» لنسخ الأسعار والإعدادات لشاشة ثانية (صور الإعلان والتفعيل ما بيننسخوا)."
   }
 }
