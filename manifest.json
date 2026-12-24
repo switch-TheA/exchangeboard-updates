@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionName": "0.8.13",
-    "versionCode": 27,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-0.8.13.apk",
-    "sha256": "4cbf0af2e5f0d40291d9f644b7c66c19560ddb189a81e727885aa44e0733136b",
-    "notes": "نقل التحديثات إلى مستودع خاص بها، منفصل عن موقع Switch."
+    "versionName": "1.4.0",
+    "versionCode": 28,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.0.apk",
+    "sha256": "a91bee79eb906d452c7cd07e232dc82c4bee6e72e19ddb661b721880d25362a2",
+    "notes": "توحيد أرقام الإصدارات بين الشاشة والريموت: صار الاثنان بنفس الرقم 1.4.0 وبيتحركوا سوا من هلق. بدون تغيير بالميزات."
   },
   "remote": {
-    "versionName": "1.3.10",
-    "versionCode": 14,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.3.10.apk",
-    "sha256": "4efebfe487b301a8a5624b3038933340617bb4488dc0eb4cd4d5d93d532eb276",
-    "notes": "نقل التحديثات إلى مستودع خاص بها، منفصل عن موقع Switch."
+    "versionName": "1.4.0",
+    "versionCode": 15,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.0.apk",
+    "sha256": "fd169caa2c6824096b5a4f6fa7e6852dc9d46d2b908c56648d0ad02505bf550d",
+    "notes": "توحيد أرقام الإصدارات بين الشاشة والريموت: صار الاثنان بنفس الرقم 1.4.0 وبيتحركوا سوا من هلق. بدون تغيير بالميزات."
   }
 }
