@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionName": "1.4.0",
-    "versionCode": 28,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.0.apk",
-    "sha256": "a91bee79eb906d452c7cd07e232dc82c4bee6e72e19ddb661b721880d25362a2",
-    "notes": "توحيد أرقام الإصدارات بين الشاشة والريموت: صار الاثنان بنفس الرقم 1.4.0 وبيتحركوا سوا من هلق. بدون تغيير بالميزات."
+    "versionName": "1.4.1",
+    "versionCode": 29,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.1.apk",
+    "sha256": "78a9703caee170153dfa2974cfd9c0ee43510063175be35beae42731ddc4a193",
+    "notes": "التحكم بحجم الواجهة تكبيراً وتصغيراً مع ملاءمة أفضل للشاشات، صورة الإعلان كاملة بدون قص، وثيما LED كبير وLED مدمج."
   },
   "remote": {
-    "versionName": "1.4.0",
-    "versionCode": 15,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.0.apk",
-    "sha256": "fd169caa2c6824096b5a4f6fa7e6852dc9d46d2b908c56648d0ad02505bf550d",
-    "notes": "توحيد أرقام الإصدارات بين الشاشة والريموت: صار الاثنان بنفس الرقم 1.4.0 وبيتحركوا سوا من هلق. بدون تغيير بالميزات."
+    "versionName": "1.4.1",
+    "versionCode": 16,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.1.apk",
+    "sha256": "a4d3ba9324b02214b643ac75454ea16b16f9ee70342ae04e741e39ffa23afb61",
+    "notes": "التحكم بحجم الواجهة على التلفزيون، خيار الصورة الكاملة للإعلان، وثيما LED كبير وLED مدمج."
   }
 }
