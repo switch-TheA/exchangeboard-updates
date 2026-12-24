@@ -1,16 +1,16 @@
 {
   "tv": {
-    "versionName": "1.4.3",
-    "versionCode": 31,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.3.apk",
-    "sha256": "a9523a08b2203b1dace812d7fff3d5e2e8c01d4c5cf877cafe7057bf4be60c70",
-    "notes": "إبقاء الشاشة مضيئة دائماً والتشغيل التلقائي عند تشغيل الشاشة (خياران بالإعدادات والريموت، مفعّلان افتراضياً)."
+    "versionName": "1.4.4",
+    "versionCode": 32,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.4.apk",
+    "sha256": "38582d89652594a409df378cb31d81894961b7d58a1b873d3e65e3e18a1d2fb9",
+    "notes": "أربعة ثيمات جديدة: أزرق ليلي، أسود ذهبي، أبيض نظيف، بنفسجي عصري، مع واجهة أنظف وتباعد موحّد وأرقام أوضح. الثيمات الجديدة بتحترم حجم الواجهة وإعلان الصورة الكاملة."
   },
   "remote": {
-    "versionName": "1.4.3",
-    "versionCode": 18,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.3.apk",
-    "sha256": "6379ee77131c0700f6d2d16117617fbe99a0a50728049dd702bf4fbb1e2c75a0",
-    "notes": "التحكم بإبقاء الشاشة مضيئة والتشغيل التلقائي، وزر «نسخ إلى شاشة أخرى» لنسخ الأسعار والإعدادات لشاشة ثانية (صور الإعلان والتفعيل ما بيننسخوا)."
+    "versionName": "1.4.4",
+    "versionCode": 19,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.4.apk",
+    "sha256": "419d6ace216675364db24f93b47d2d12939137c62123a186373463d7d551bfbe",
+    "notes": "اختيار الثيمات الأربعة الجديدة من قسم الشكل، وواجهة ريموت أنظف: بطاقات أوضح وأزرار أكبر ومساحات مريحة."
   }
 }
