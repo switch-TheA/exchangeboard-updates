@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.4.9",
-    "versionCode": 37,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.9.apk",
-    "sha256": "8dd9fbe8e279dbb3caeea03471d3dfa62da82605196a7f981fd755750c4599f7",
-    "notes": "إصلاح النسخ إلى شاشة أخرى: إعادة اكتشاف عنوان الشاشة إذا تغيّر، إعادة محاولة، واستعمال آخر حالة متزامنة حتى ما يفشل النسخ."
+    "versionName": "1.5.0",
+    "versionCode": 38,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.0.apk",
+    "sha256": "63724a4f7d505c27071c1bcb0ae6247f4f9c1de3fe7dc97a2df3d1916614b1f8",
+    "notes": "تحسينات جودة وأمان: الشاشة ما بتنام أبداً أثناء فتح التطبيق، أنيميشن «جارٍ النسخ/التحديث» بالريموت، وحماية إضافية للاقتران والتحديثات."
   },
   "remote": {
-    "versionName": "1.4.9",
-    "versionCode": 24,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.9.apk",
-    "sha256": "ee0da3673c9e1db6f60b428147c9d2e12919572557dad2f9beb688edd15b4aa6",
-    "notes": "إصلاح النسخ إلى شاشة أخرى: إعادة اكتشاف عنوان الشاشة إذا تغيّر، إعادة محاولة، واستعمال آخر حالة متزامنة حتى ما يفشل النسخ."
+    "versionName": "1.5.0",
+    "versionCode": 25,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.0.apk",
+    "sha256": "2b3bad1c56edcd7b57986843e36cf77e1259fcd1cdfba8a6809f44e3ee4723f5",
+    "notes": "تحسينات جودة وأمان: الشاشة ما بتنام أبداً أثناء فتح التطبيق، أنيميشن «جارٍ النسخ/التحديث» بالريموت، وحماية إضافية للاقتران والتحديثات."
   },
   "windows": {
     "versionName": "1.4.9",
