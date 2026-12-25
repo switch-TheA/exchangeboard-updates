@@ -1,22 +1,22 @@
 {
   "tv": {
-    "versionName": "1.4.8",
-    "versionCode": 36,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.8.apk",
-    "sha256": "ac8b01e947cd15aead3be50b86c9e7d46b03a54dab4f81dea1fc9f9de5b1f02c",
-    "notes": "إصلاح ألوان الكريسماس: ثلج أبيض ناصع وقبعة سانتا حمراء واضحة بحجم مناسب لا تُقص من الطرف."
+    "versionName": "1.4.9",
+    "versionCode": 37,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.4.9.apk",
+    "sha256": "8dd9fbe8e279dbb3caeea03471d3dfa62da82605196a7f981fd755750c4599f7",
+    "notes": "إصلاح النسخ إلى شاشة أخرى: إعادة اكتشاف عنوان الشاشة إذا تغيّر، إعادة محاولة، واستعمال آخر حالة متزامنة حتى ما يفشل النسخ."
   },
   "remote": {
-    "versionName": "1.4.8",
-    "versionCode": 23,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.8.apk",
-    "sha256": "54decb282ff0593c6e041fd31dfa57dd071bdcbccdf3bb3a238cfc10a7675c8f",
-    "notes": "تحديث موحّد 1.4.8 مع الداشبورد والويندوز: إصلاح ألوان ثيمات الكريسماس."
+    "versionName": "1.4.9",
+    "versionCode": 24,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.4.9.apk",
+    "sha256": "ee0da3673c9e1db6f60b428147c9d2e12919572557dad2f9beb688edd15b4aa6",
+    "notes": "إصلاح النسخ إلى شاشة أخرى: إعادة اكتشاف عنوان الشاشة إذا تغيّر، إعادة محاولة، واستعمال آخر حالة متزامنة حتى ما يفشل النسخ."
   },
   "windows": {
-    "versionName": "1.4.8",
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-Setup-1.4.8.exe",
-    "sha256": "65b5ca563236213ff9c61662744193350e779f3ae5fcafaef13b3861664b41a8",
-    "notes": "إصلاح ألوان الكريسماس وموضع قبعة سانتا حتى لا تُقص من الطرف."
+    "versionName": "1.4.9",
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-Setup-1.4.9.exe",
+    "sha256": "76af1dfc98a4a1910a6bf8891020d1cee3165a6ff0fec0424f77bf8fc8353f7a",
+    "notes": "إصلاح النسخ إلى شاشة أخرى: إعادة اكتشاف عنوان الشاشة إذا تغيّر، إعادة محاولة، واستعمال آخر حالة متزامنة حتى ما يفشل النسخ."
   }
 }
