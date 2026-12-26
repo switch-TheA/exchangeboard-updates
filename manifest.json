@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.4",
-    "versionCode": 42,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.4.apk",
-    "sha256": "6817a1adab0e0dd10a85f3adcd5424a70a3e4d0e95157eb16b74466dcf8867e9",
-    "notes": "تحسين التحديث: إرسال نسخة الشاشة من الريموت عبر الواي فاي، حماية أقوى لبقاء الشاشة مضيئة ومنع شاشة الصور، وإصلاحات موثوقية للتنزيل والتثبيت والإلغاء."
+    "versionName": "1.5.5",
+    "versionCode": 43,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.5.apk",
+    "sha256": "52e28eca9deb3469388d50f463c44d73fcc0c95f0626ca13c83b0e8732c9e9ae",
+    "notes": "ميزة جديدة: زر «إيقاف العرض للتحديث» بالريموت بيوقف عرض الأسعار على الشاشة وبيظهر شاشة «جارٍ التحديث…» أنيقة لحتى تلغيه من الريموت أو من الشاشة نفسها."
   },
   "remote": {
-    "versionName": "1.5.4",
-    "versionCode": 29,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.4.apk",
-    "sha256": "0867391075f47c35ed620be94c27b97c21c695d46a2c1ebb36f608aaafe8e12c",
-    "notes": "تحسين التحديث: إرسال نسخة الشاشة من الريموت عبر الواي فاي، حماية أقوى لبقاء الشاشة مضيئة ومنع شاشة الصور، وإصلاحات موثوقية للتنزيل والتثبيت والإلغاء."
+    "versionName": "1.5.5",
+    "versionCode": 30,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.5.apk",
+    "sha256": "2b685dd71ab669fa92cc0a5e349ac55cf2dd15ea37b15dd88b9118fd6411726f",
+    "notes": "ميزة جديدة: زر «إيقاف العرض للتحديث» بالريموت بيوقف عرض الأسعار على الشاشة وبيظهر شاشة «جارٍ التحديث…» أنيقة لحتى تلغيه من الريموت أو من الشاشة نفسها."
   },
   "windows": {
     "versionName": "1.4.9",
