@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.1",
-    "versionCode": 39,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.1.apk",
-    "sha256": "508234d6463fa242e1cc491a93ff692edd5376754b64ff8b1d25e29e3fa712a6",
-    "notes": "إصلاح تعليق «جارٍ فحص التحديثات»: حد زمني صارم للفحص مع إعادة محاولة ورسالة خطأ واضحة وزر إعادة فحص، فما عاد يعلّق أبداً."
+    "versionName": "1.5.2",
+    "versionCode": 40,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.2.apk",
+    "sha256": "e47d749c8b18d35d7cf90d088d2fc3670ec84f1be78e31183b7feb885b3de8ee",
+    "notes": "إصلاح فحص التحديثات على شاشات التلفاز: روابط بديلة إذا تعذّر الوصول للرابط الأساسي، وفتح مثبّت النظام مباشرة حتى ما يحوّلك لبحث Google Play."
   },
   "remote": {
-    "versionName": "1.5.1",
-    "versionCode": 26,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.1.apk",
-    "sha256": "5948288d011455eeaf9a7a95bc7643a14d35ac20eafc22d42aeade0643bb2b8f",
-    "notes": "إصلاح تعليق «جارٍ فحص التحديثات»: حد زمني صارم للفحص مع إعادة محاولة ورسالة خطأ واضحة وزر إعادة فحص، فما عاد يعلّق أبداً."
+    "versionName": "1.5.2",
+    "versionCode": 27,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.2.apk",
+    "sha256": "69b08909ff9dcf82b7920455de1be04537c05969e1106aef7185a94276732bd8",
+    "notes": "إصلاح فحص التحديثات على شاشات التلفاز: روابط بديلة إذا تعذّر الوصول للرابط الأساسي، وفتح مثبّت النظام مباشرة حتى ما يحوّلك لبحث Google Play."
   },
   "windows": {
     "versionName": "1.4.9",
