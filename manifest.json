@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.2",
-    "versionCode": 40,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.2.apk",
-    "sha256": "e47d749c8b18d35d7cf90d088d2fc3670ec84f1be78e31183b7feb885b3de8ee",
-    "notes": "إصلاح فحص التحديثات على شاشات التلفاز: روابط بديلة إذا تعذّر الوصول للرابط الأساسي، وفتح مثبّت النظام مباشرة حتى ما يحوّلك لبحث Google Play."
+    "versionName": "1.5.3",
+    "versionCode": 41,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.3.apk",
+    "sha256": "8f1a917bd170b9400c23fdfe2704d20d79ff584c70d6e81990693d0150eb1f2f",
+    "notes": "إصلاح تعليق النسخ إلى شاشة أخرى: مهلة قصوى 45 ثانية، خطوات واضحة أثناء النسخ، زر إلغاء، ورسالة واضحة إذا الشاشة غير متاحة بدل الانتظار بلا نهاية."
   },
   "remote": {
-    "versionName": "1.5.2",
-    "versionCode": 27,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.2.apk",
-    "sha256": "69b08909ff9dcf82b7920455de1be04537c05969e1106aef7185a94276732bd8",
-    "notes": "إصلاح فحص التحديثات على شاشات التلفاز: روابط بديلة إذا تعذّر الوصول للرابط الأساسي، وفتح مثبّت النظام مباشرة حتى ما يحوّلك لبحث Google Play."
+    "versionName": "1.5.3",
+    "versionCode": 28,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.3.apk",
+    "sha256": "26cd04e4bf81f61773f6b8bc6a82da256e8bd4a661b16cb26b08439ed7436b07",
+    "notes": "إصلاح تعليق النسخ إلى شاشة أخرى: مهلة قصوى 45 ثانية، خطوات واضحة أثناء النسخ، زر إلغاء، ورسالة واضحة إذا الشاشة غير متاحة بدل الانتظار بلا نهاية."
   },
   "windows": {
     "versionName": "1.4.9",
