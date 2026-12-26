@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.3",
-    "versionCode": 41,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.3.apk",
-    "sha256": "8f1a917bd170b9400c23fdfe2704d20d79ff584c70d6e81990693d0150eb1f2f",
-    "notes": "إصلاح تعليق النسخ إلى شاشة أخرى: مهلة قصوى 45 ثانية، خطوات واضحة أثناء النسخ، زر إلغاء، ورسالة واضحة إذا الشاشة غير متاحة بدل الانتظار بلا نهاية."
+    "versionName": "1.5.4",
+    "versionCode": 42,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.4.apk",
+    "sha256": "6817a1adab0e0dd10a85f3adcd5424a70a3e4d0e95157eb16b74466dcf8867e9",
+    "notes": "تحسين التحديث: إرسال نسخة الشاشة من الريموت عبر الواي فاي، حماية أقوى لبقاء الشاشة مضيئة ومنع شاشة الصور، وإصلاحات موثوقية للتنزيل والتثبيت والإلغاء."
   },
   "remote": {
-    "versionName": "1.5.3",
-    "versionCode": 28,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.3.apk",
-    "sha256": "26cd04e4bf81f61773f6b8bc6a82da256e8bd4a661b16cb26b08439ed7436b07",
-    "notes": "إصلاح تعليق النسخ إلى شاشة أخرى: مهلة قصوى 45 ثانية، خطوات واضحة أثناء النسخ، زر إلغاء، ورسالة واضحة إذا الشاشة غير متاحة بدل الانتظار بلا نهاية."
+    "versionName": "1.5.4",
+    "versionCode": 29,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.4.apk",
+    "sha256": "0867391075f47c35ed620be94c27b97c21c695d46a2c1ebb36f608aaafe8e12c",
+    "notes": "تحسين التحديث: إرسال نسخة الشاشة من الريموت عبر الواي فاي، حماية أقوى لبقاء الشاشة مضيئة ومنع شاشة الصور، وإصلاحات موثوقية للتنزيل والتثبيت والإلغاء."
   },
   "windows": {
     "versionName": "1.4.9",
