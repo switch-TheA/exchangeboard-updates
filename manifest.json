@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.7",
-    "versionCode": 45,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.7.apk",
-    "sha256": "6d6d5b0cc375ec342c78a2b0b97732f10d9759e9dd543d51c55c238c2d3b54f1",
-    "notes": "ثيم جديد «رأس السنة 2027»: كحلي وذهبي مع ألعاب نارية خفيفة بالزاوية وشريط «آخر تحديث» ذهبي وعدّاد صغير لبداية السنة الجديدة، والأسعار واضحة. اختره من الريموت ← الشكل ← اللون، أو من إعدادات الشاشة."
+    "versionName": "1.5.8",
+    "versionCode": 46,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.8.apk",
+    "sha256": "06b7cbecc25d8849d3cb0c1dfbaa56bff3379bb60e65e5c68aed6577fa52e7ed",
+    "notes": "تحسين ثيم «رأس السنة 2027»: ألعاب نارية واقعية بجسيمات وذيول متساقطة وألوان غنية حول عدّاد السنة الجديدة، وتزيد وتيرتها قرب منتصف الليل، وعند الصفر احتفال قصير مع «مبروك، إن شاء الله سنة سعيدة عليكم». الأسعار واضحة."
   },
   "remote": {
-    "versionName": "1.5.7",
-    "versionCode": 32,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.7.apk",
-    "sha256": "12b0d25043f03a5392c88e4c735dccd98d667f073f0ac3153473c6b3cf22bd5a",
-    "notes": "ثيم جديد «رأس السنة 2027»: كحلي وذهبي مع ألعاب نارية خفيفة بالزاوية وشريط «آخر تحديث» ذهبي وعدّاد صغير لبداية السنة الجديدة، والأسعار واضحة. اختره من الريموت ← الشكل ← اللون، أو من إعدادات الشاشة."
+    "versionName": "1.5.8",
+    "versionCode": 33,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.8.apk",
+    "sha256": "b3f137e33ca5c60d35520079f47c5e293fef3bfe39b14b334133135da895d62b",
+    "notes": "تحسين ثيم «رأس السنة 2027»: ألعاب نارية واقعية بجسيمات وذيول متساقطة وألوان غنية حول عدّاد السنة الجديدة، وتزيد وتيرتها قرب منتصف الليل، وعند الصفر احتفال قصير مع «مبروك، إن شاء الله سنة سعيدة عليكم». الأسعار واضحة."
   },
   "windows": {
     "versionName": "1.4.9",
