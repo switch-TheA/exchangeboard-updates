@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.10",
-    "versionCode": 48,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.10.apk",
-    "sha256": "8699bacc040689a7344f8d66e72a8656331dd519679b7380739965ce40e0946d",
-    "notes": "العدّاد صار كبسولة صغيرة شفافة داخل الشريط الذهبي أسفل الشاشة في ثيمي رأس السنة 2027، مع لمسات أجمل للألعاب النارية. احتفال LED عند منتصف الليل 20 ثانية بالضبط ثم ينتهي، والثيم الأساسي 18 ثانية."
+    "versionName": "1.6.0",
+    "versionCode": 49,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.6.0.apk",
+    "sha256": "3d86d42cda3919f6723d32be0a06185fdc460f4d3c912228e6b7f06cc8ff4951",
+    "notes": "إصلاح عاجل: اختيار ثيم رأس السنة 2027 أو LED رأس السنة ما عاد يخرج من التطبيق. الألعاب النارية الواقعية والعدّاد الصغير واحتفال منتصف الليل كما هما."
   },
   "remote": {
-    "versionName": "1.5.10",
-    "versionCode": 35,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.10.apk",
-    "sha256": "e0d0c3a803fb4d0c5c1fa045ef91d214b0bf8f7f69da1375ac6d88e02b0233a9",
-    "notes": "العدّاد صار كبسولة صغيرة شفافة داخل الشريط الذهبي أسفل الشاشة في ثيمي رأس السنة 2027، مع لمسات أجمل للألعاب النارية. احتفال LED عند منتصف الليل 20 ثانية بالضبط ثم ينتهي، والثيم الأساسي 18 ثانية."
+    "versionName": "1.6.0",
+    "versionCode": 36,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.6.0.apk",
+    "sha256": "acc2f3cd49fe9446df1959847381409a343009d1273e89375bc2f55ce3211be3",
+    "notes": "إصلاح عاجل: اختيار ثيم رأس السنة 2027 أو LED رأس السنة ما عاد يخرج من التطبيق. الألعاب النارية الواقعية والعدّاد الصغير واحتفال منتصف الليل كما هما."
   },
   "windows": {
     "versionName": "1.4.9",
