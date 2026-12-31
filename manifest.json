@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.6.0",
-    "versionCode": 50,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.6.0.apk",
-    "sha256": "374c5eeda250ac0df6c838a56d72ef5de9dc3b327ec19596e423dd1847604228",
-    "notes": "ألعاب نارية ملوّنة بوضوح، كل انفجار بلون مختلف، إزالة الشفافية من الأعلى، وتناسق أفضل للشريط السفلي وكبسولة العدّاد. نفس الإصدار 1.6.0."
+    "versionName": "1.6.1",
+    "versionCode": 51,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.6.1.apk",
+    "sha256": "47621841b180e54693ec5f578faacd5e635c82f180dc3e69ef9cf824df2193e8",
+    "notes": "تخفيف الألعاب النارية بثيمَي رأس السنة: تظهر ببطء وبعدد أقل مع شفافية خفيفة جداً، وتبقى ملوّنة وواقعية. احتفال منتصف الليل كما هو."
   },
   "remote": {
-    "versionName": "1.6.0",
-    "versionCode": 37,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.6.0.apk",
-    "sha256": "617a85f44d1ac053d5deb1727d7275f1e6447378592bd8760f09a514d54f26cb",
-    "notes": "ألعاب نارية ملوّنة بوضوح، كل انفجار بلون مختلف، إزالة الشفافية من الأعلى، وتناسق أفضل للشريط السفلي وكبسولة العدّاد. نفس الإصدار 1.6.0."
+    "versionName": "1.6.1",
+    "versionCode": 38,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.6.1.apk",
+    "sha256": "cfea29781f63d5082e9f9ba00fc69a562314b7337b5ee7b1ffd8b820114581f3",
+    "notes": "تخفيف الألعاب النارية بثيمَي رأس السنة: تظهر ببطء وبعدد أقل مع شفافية خفيفة جداً، وتبقى ملوّنة وواقعية. احتفال منتصف الليل كما هو."
   },
   "windows": {
     "versionName": "1.4.9",
