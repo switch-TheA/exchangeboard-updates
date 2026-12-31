@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.8",
-    "versionCode": 46,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.8.apk",
-    "sha256": "06b7cbecc25d8849d3cb0c1dfbaa56bff3379bb60e65e5c68aed6577fa52e7ed",
-    "notes": "تحسين ثيم «رأس السنة 2027»: ألعاب نارية واقعية بجسيمات وذيول متساقطة وألوان غنية حول عدّاد السنة الجديدة، وتزيد وتيرتها قرب منتصف الليل، وعند الصفر احتفال قصير مع «مبروك، إن شاء الله سنة سعيدة عليكم». الأسعار واضحة."
+    "versionName": "1.5.9",
+    "versionCode": 47,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.9.apk",
+    "sha256": "3dcdebcd8aa503cc961be5b04a07af0ef8fc7c4119b45da6ac8bc6aaa96e6e7f",
+    "notes": "ثيم جديد «LED رأس السنة 2027»: شبكة LED كاملة الشاشة بأسعار كبيرة واضحة، عدّاد سنة جديدة أعلى الشاشة وبشفافية زجاجية أكبر، ألعاب نارية خفيفة، واحتفال عند منتصف الليل 20 ثانية بالضبط ثم ينتهي."
   },
   "remote": {
-    "versionName": "1.5.8",
-    "versionCode": 33,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.8.apk",
-    "sha256": "b3f137e33ca5c60d35520079f47c5e293fef3bfe39b14b334133135da895d62b",
-    "notes": "تحسين ثيم «رأس السنة 2027»: ألعاب نارية واقعية بجسيمات وذيول متساقطة وألوان غنية حول عدّاد السنة الجديدة، وتزيد وتيرتها قرب منتصف الليل، وعند الصفر احتفال قصير مع «مبروك، إن شاء الله سنة سعيدة عليكم». الأسعار واضحة."
+    "versionName": "1.5.9",
+    "versionCode": 34,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.9.apk",
+    "sha256": "6096a911cbcb6e4321e33d09472a0dcfd736875ec6cba472e2953770b952bd7b",
+    "notes": "ثيم جديد «LED رأس السنة 2027»: شبكة LED كاملة الشاشة بأسعار كبيرة واضحة، عدّاد سنة جديدة أعلى الشاشة وبشفافية زجاجية أكبر، ألعاب نارية خفيفة، واحتفال عند منتصف الليل 20 ثانية بالضبط ثم ينتهي."
   },
   "windows": {
     "versionName": "1.4.9",
