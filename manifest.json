@@ -1,17 +1,17 @@
 {
   "tv": {
     "versionName": "1.6.0",
-    "versionCode": 49,
+    "versionCode": 50,
     "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.6.0.apk",
-    "sha256": "3d86d42cda3919f6723d32be0a06185fdc460f4d3c912228e6b7f06cc8ff4951",
-    "notes": "إصلاح عاجل: اختيار ثيم رأس السنة 2027 أو LED رأس السنة ما عاد يخرج من التطبيق. الألعاب النارية الواقعية والعدّاد الصغير واحتفال منتصف الليل كما هما."
+    "sha256": "374c5eeda250ac0df6c838a56d72ef5de9dc3b327ec19596e423dd1847604228",
+    "notes": "ألعاب نارية ملوّنة بوضوح، كل انفجار بلون مختلف، إزالة الشفافية من الأعلى، وتناسق أفضل للشريط السفلي وكبسولة العدّاد. نفس الإصدار 1.6.0."
   },
   "remote": {
     "versionName": "1.6.0",
-    "versionCode": 36,
+    "versionCode": 37,
     "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.6.0.apk",
-    "sha256": "acc2f3cd49fe9446df1959847381409a343009d1273e89375bc2f55ce3211be3",
-    "notes": "إصلاح عاجل: اختيار ثيم رأس السنة 2027 أو LED رأس السنة ما عاد يخرج من التطبيق. الألعاب النارية الواقعية والعدّاد الصغير واحتفال منتصف الليل كما هما."
+    "sha256": "617a85f44d1ac053d5deb1727d7275f1e6447378592bd8760f09a514d54f26cb",
+    "notes": "ألعاب نارية ملوّنة بوضوح، كل انفجار بلون مختلف، إزالة الشفافية من الأعلى، وتناسق أفضل للشريط السفلي وكبسولة العدّاد. نفس الإصدار 1.6.0."
   },
   "windows": {
     "versionName": "1.4.9",
