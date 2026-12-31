@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.6.2",
-    "versionCode": 52,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.6.2.apk",
-    "sha256": "f1ce3a48ea806fa24075ded80bba32a4fe0746a50f99b471110c4b029bb70d3e",
-    "notes": "خلفية احتفالية نازلة خلف الأسعار بثيمَي رأس السنة متل النسخة القديمة: قطع صغيرة متناثرة بشفافية خفيفة ونزول هادئ، مع ألعاب نارية ملوّنة واقعية بطيئة ومخففة. مربعات الأسعار مصمتة على طبيعتها."
+    "versionName": "1.6.3",
+    "versionCode": 53,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.6.3.apk",
+    "sha256": "a83041b28aa84045f9c3735409e3284ed3d6f9467f9d731360127f653d4a9528",
+    "notes": "قصاصات احتفالية خفيفة نازلة فوق مربعات الأسعار بثيمَي رأس السنة متل النسخة القديمة، باينة عبر اللوحة والأسعار واضحة، مع ألعاب نارية ملوّنة واقعية بطيئة ومخففة."
   },
   "remote": {
-    "versionName": "1.6.2",
-    "versionCode": 39,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.6.2.apk",
-    "sha256": "9d876b33e18f1128a67925a5ef47df4392c538be931e6f7af0aa292cd11d0252",
-    "notes": "خلفية احتفالية نازلة خلف الأسعار بثيمَي رأس السنة متل النسخة القديمة: قطع صغيرة متناثرة بشفافية خفيفة ونزول هادئ، مع ألعاب نارية ملوّنة واقعية بطيئة ومخففة. مربعات الأسعار مصمتة على طبيعتها."
+    "versionName": "1.6.3",
+    "versionCode": 40,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.6.3.apk",
+    "sha256": "a6fbad3260b92068c85c914aab925e2585d8ff3a8392cd34a999906584b818b8",
+    "notes": "قصاصات احتفالية خفيفة نازلة فوق مربعات الأسعار بثيمَي رأس السنة متل النسخة القديمة، باينة عبر اللوحة والأسعار واضحة، مع ألعاب نارية ملوّنة واقعية بطيئة ومخففة."
   },
   "windows": {
     "versionName": "1.4.9",
