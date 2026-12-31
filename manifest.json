@@ -1,17 +1,17 @@
 {
   "tv": {
-    "versionName": "1.5.9",
-    "versionCode": 47,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.9.apk",
-    "sha256": "3dcdebcd8aa503cc961be5b04a07af0ef8fc7c4119b45da6ac8bc6aaa96e6e7f",
-    "notes": "ثيم جديد «LED رأس السنة 2027»: شبكة LED كاملة الشاشة بأسعار كبيرة واضحة، عدّاد سنة جديدة أعلى الشاشة وبشفافية زجاجية أكبر، ألعاب نارية خفيفة، واحتفال عند منتصف الليل 20 ثانية بالضبط ثم ينتهي."
+    "versionName": "1.5.10",
+    "versionCode": 48,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoard-1.5.10.apk",
+    "sha256": "8699bacc040689a7344f8d66e72a8656331dd519679b7380739965ce40e0946d",
+    "notes": "العدّاد صار كبسولة صغيرة شفافة داخل الشريط الذهبي أسفل الشاشة في ثيمي رأس السنة 2027، مع لمسات أجمل للألعاب النارية. احتفال LED عند منتصف الليل 20 ثانية بالضبط ثم ينتهي، والثيم الأساسي 18 ثانية."
   },
   "remote": {
-    "versionName": "1.5.9",
-    "versionCode": 34,
-    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.9.apk",
-    "sha256": "6096a911cbcb6e4321e33d09472a0dcfd736875ec6cba472e2953770b952bd7b",
-    "notes": "ثيم جديد «LED رأس السنة 2027»: شبكة LED كاملة الشاشة بأسعار كبيرة واضحة، عدّاد سنة جديدة أعلى الشاشة وبشفافية زجاجية أكبر، ألعاب نارية خفيفة، واحتفال عند منتصف الليل 20 ثانية بالضبط ثم ينتهي."
+    "versionName": "1.5.10",
+    "versionCode": 35,
+    "url": "https://raw.githubusercontent.com/switch-TheA/exchangeboard-updates/main/ExchangeBoardRemote-1.5.10.apk",
+    "sha256": "e0d0c3a803fb4d0c5c1fa045ef91d214b0bf8f7f69da1375ac6d88e02b0233a9",
+    "notes": "العدّاد صار كبسولة صغيرة شفافة داخل الشريط الذهبي أسفل الشاشة في ثيمي رأس السنة 2027، مع لمسات أجمل للألعاب النارية. احتفال LED عند منتصف الليل 20 ثانية بالضبط ثم ينتهي، والثيم الأساسي 18 ثانية."
   },
   "windows": {
     "versionName": "1.4.9",
